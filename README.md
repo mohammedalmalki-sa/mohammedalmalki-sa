@@ -1,6 +1,8 @@
-# Mohammed AlMalki
-**Cybersecurity Undergraduate · Cyber Defense & Blue Team**  
-University of Jeddah · Saudi Arabia
+![Mohammed — Cybersecurity Undergraduate | Blue Team, Network Security, Cyber Defense](assets/cyber-defense-banner.jpg)
+
+# Mohammed Al-Maliki
+**Cybersecurity Undergraduate at University of Jeddah · Cyber Defense & Security Engineering**  
+Saudi Arabia · [LinkedIn](https://www.linkedin.com/in/mohammed-al-maliki-a419b03a5/)
 
 I am a cybersecurity undergraduate building a strong foundation in defensive security, secure software development, and systems. I turn academic concepts into practical, documented projects and aim to develop skills that help organizations protect their systems and data.
 
