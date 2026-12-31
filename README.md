@@ -28,15 +28,17 @@ I am a cybersecurity undergraduate building a strong foundation in defensive sec
 
 [**My Journey in CS**](https://github.com/mohammedalmalki-sa/my-journey-in-cs) — Academic learning, programming exercises, and projects.
 
-### Project roadmap
+### Blue Team engineering labs
 
-Each planned project connects university coursework with a real defensive security problem. Repositories will be linked here when the corresponding implementations are ready.
+Three coursework-aligned learning projects that span endpoint monitoring, incident response, and security analytics. Initial implementations were prepared with AI assistance; the portfolio is intended for hands-on study, independent verification, and further development.
 
-| Semester | Project | Technology | Status |
+| Semester | Project | Technology | Capabilities |
 | :--- | :--- | :--- | :--- |
-| 01 | Endpoint Integrity & Telemetry Agent | C | Planned |
-| 02 | Security Incident Management Platform | Java, SQL | Planned |
-| 03 | Detection Engineering Engine | Rust, SQL | Planned |
+| 01 | [Endpoint Integrity Agent](https://github.com/mohammedalmalki-sa/endpoint-integrity-agent) | C, OpenSSL | SHA-256 baselines, file change detection, JSONL event export |
+| 02 | [Security Incident Management](https://github.com/mohammedalmalki-sa/security-incident-management) | Java, SQL | Triage, case lifecycle, evidence references, audit trail |
+| 03 | [Detection Engine](https://github.com/mohammedalmalki-sa/detection-engine) | Rust, SQLite | Event ingestion, correlation rules, persistent alerts |
+
+**Integration path:** Endpoint integrity events → detection and correlation → incident investigation. See the individual repositories for scope, test instructions, and limitations.
 
 ## Professional development
 
