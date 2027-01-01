@@ -1,53 +1,38 @@
-![Mohammed — Cybersecurity Undergraduate | Blue Team, Network Security, Cyber Defense](assets/cyber-defense-banner.jpg)
+![Mohammed Al-Maliki — Cybersecurity Undergraduate | Cyber Defense and Security Engineering](assets/cyber-defense-banner.jpg)
 
 # Mohammed Al-Maliki
-**Cybersecurity Undergraduate at University of Jeddah · Cyber Defense & Security Engineering**  
-Saudi Arabia · [LinkedIn](https://www.linkedin.com/in/mohammed-al-maliki-a419b03a5/)
 
-I am a cybersecurity undergraduate building a strong foundation in defensive security, secure software development, and systems. I turn academic concepts into practical, documented projects and aim to develop skills that help organizations protect their systems and data.
+**Cybersecurity Undergraduate · University of Jeddah**  
+Cyber Defense · Security Engineering · Secure Systems  
+Jeddah, Saudi Arabia | [LinkedIn](https://www.linkedin.com/in/mohammed-al-maliki-a419b03a5/)
 
-## Academic background
-
-| University | Degree | Academic focus |
-| :--- | :--- | :--- |
-| University of Jeddah | B.Sc. in Cybersecurity | Secure programming, computer organization, and databases |
-
-## Technical foundation
-
-- **Programming:** C, Java, Rust
-- **Databases:** SQL, relational database fundamentals
-- **Core computing:** Object-oriented programming, computer organization, secure programming, and statistics
-- **Currently developing:** Networking, Linux, security monitoring, and incident investigation
-
-## Cyber defense interests
-
-- Threat detection and security monitoring
-- Endpoint and system security
-- Incident response and digital forensics
-- Security engineering and secure software development
+I am developing a foundation in defensive security, reliable software and computer systems. My academic work includes Rust secure programming, MIPS assembly, computer architecture and relational databases. I am building practical skills through authorized lab exercises and reproducible project reviews, with the goal of preparing for future student internships.
 
 ## Portfolio
 
-[**My Journey in CS**](https://github.com/mohammedalmalki-sa/my-journey-in-cs) — Academic learning, programming exercises, and projects.
+| Project | Technology | Scope |
+| --- | --- | --- |
+| [Detection Engine](https://github.com/mohammedalmalki-sa/detection-engine) | Rust · SQLite | Event validation, correlation and investigation-ready alerts |
+| [Endpoint Integrity Agent](https://github.com/mohammedalmalki-sa/endpoint-integrity-agent) | C · OpenSSL | Local file integrity baselines and structured change events |
+| [Security Incident Management](https://github.com/mohammedalmalki-sa/security-incident-management) | Java · SQL | Local incident lifecycle, evidence references and audit timeline |
+| [Academic Journey](https://github.com/mohammedalmalki-sa/my-journey-in-cs) | MIPS · Rust · SQL | Coursework and evidence of individual contributions |
+| [Cyber Defense Engineering Lab](https://github.com/mohammedalmalki-sa/my-journey-in-cs/tree/main/labs/cyber-defense) | Python · Synthetic data | Offline analysis, investigation template, and future monitoring/hardening exercises |
 
-### Blue Team engineering labs
+The defensive prototypes, starter scripts and documentation were prepared with AI assistance. Independent execution, comprehension, extension and verification are ongoing learning objectives. These are educational labs, not production deployments or professional work experience.
 
-Three coursework-aligned learning projects that span endpoint monitoring, incident response, and security analytics. Initial implementations were prepared with AI assistance; the portfolio is intended for hands-on study, independent verification, and further development.
+## Academic foundation
 
-| Semester | Project | Technology | Capabilities |
-| :--- | :--- | :--- | :--- |
-| 01 | [Endpoint Integrity Agent](https://github.com/mohammedalmalki-sa/endpoint-integrity-agent) | C, OpenSSL | SHA-256 baselines, file change detection, JSONL event export |
-| 02 | [Security Incident Management](https://github.com/mohammedalmalki-sa/security-incident-management) | Java, SQL | Triage, case lifecycle, evidence references, audit trail |
-| 03 | [Detection Engine](https://github.com/mohammedalmalki-sa/detection-engine) | Rust, SQLite | Event ingestion, correlation rules, persistent alerts |
+- University of Jeddah — B.Sc. in Cybersecurity; completed Level 3.
+- Secure programming (Rust), computer organization, MIPS assembly, relational databases, statistics and linear algebra.
+- Programming fundamentals: C and Java; SQL and Git/GitHub.
+- Developing: networking, Linux and Windows, log analysis, endpoint protection and incident investigation.
 
-**Integration path:** Endpoint integrity events → detection and correlation → incident investigation. See the individual repositories for scope, test instructions, and limitations.
+## Development focus
 
-## Professional development
+1. Networking and operating system fundamentals.
+2. Security monitoring, detection validation and network traffic analysis.
+3. Incident investigation, hardening, automation and secure systems.
 
-- **Google Cybersecurity Professional Certificate** — In progress
-- Building hands-on skills through controlled labs, reproducible tests, and technical documentation.
-- Interested in future internships, cooperative training, and opportunities in defensive cybersecurity.
+Google Cybersecurity Professional Certificate is a learning objective. Completed credentials will be listed only after verification.
 
----
-
-**Portfolio principle:** Build with purpose, test with care, and document what the results actually show.
+I welcome opportunities to learn from cybersecurity practitioners and contribute as a student intern.
